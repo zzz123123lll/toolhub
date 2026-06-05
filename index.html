@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToolHub — 免费在线工具</title>
+  <meta name="description" content="免费在线工具集合：JSON格式化、Base64编解码、图片压缩、二维码生成、单位换算、BMI计算等">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="site-logo">🔧 ToolHub</a>
+      <input type="text" class="header-search" id="searchInput" placeholder="🔍 搜索工具...">
+    </div>
+  </header>
+
+  <main id="tool-content"></main>
+
+  <footer class="site-footer">
+    <p>© 2026 ToolHub · 免费在线工具 · 即开即用</p>
+  </footer>
+
+  <script src="shared/router.js"></script>
+  <script src="shared/ui.js"></script>
+  <script src="shared/ads.js"></script>
+  <script src="tools/uuid.js"></script>
+  <script src="tools/bmi.js"></script>
+  <script src="tools/date.js"></script>
+  <script src="tools/unit.js"></script>
+  <script src="tools/base64.js"></script>
+  <script src="tools/color.js"></script>
+  <script src="tools/json.js"></script>
+  <script src="tools/regex.js"></script>
+  <script src="tools/qr.js"></script>
+  <script src="tools/img.js"></script>
+  <script>
+    window.addEventListener('hashchange', route);
+    window.addEventListener('DOMContentLoaded', route);
+  </script>
+</body>
+</html>
