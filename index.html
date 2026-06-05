@@ -19,7 +19,25 @@
 
   <footer class="site-footer">
     <p>© 2026 ToolHub · 免费在线工具 · 即开即用</p>
+    <div class="footer-donate">
+      <button class="donate-btn" onclick="openDonate()">☕ 请开发者喝杯咖啡</button>
+    </div>
   </footer>
+
+  <!-- 打赏弹窗 -->
+  <div class="donate-modal-overlay" id="donateOverlay" onclick="closeDonate(event)">
+    <div class="donate-modal" onclick="event.stopPropagation()">
+      <h3>☕ 支持 ToolHub</h3>
+      <p>如果这些工具帮到了你，请我喝杯咖啡吧</p>
+      <div class="donate-qr-placeholder" id="donateQr">
+        <span>请替换为你的收款码图片</span>
+      </div>
+      <p style="font-size:11px;color:var(--text-secondary);">
+        支付宝 / 微信扫码打赏
+      </p>
+      <button class="btn btn-secondary" onclick="document.getElementById('donateOverlay').classList.remove('active')">关闭</button>
+    </div>
+  </div>
 
   <script src="shared/router.js"></script>
   <script src="shared/ui.js"></script>
@@ -34,6 +52,7 @@
   <script src="tools/regex.js"></script>
   <script src="tools/qr.js"></script>
   <script src="tools/img.js"></script>
+  <script src="shared/donate.js"></script>
   <script>
     window.addEventListener('hashchange', route);
     window.addEventListener('DOMContentLoaded', route);

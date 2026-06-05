@@ -66,6 +66,12 @@ function renderHome(container) {
     html += '<p style="text-align:center;color:var(--text-secondary);padding:40px;">没有匹配的工具</p>';
   }
 
+  html += `
+    <div style="text-align:center;padding:16px 20px 8px;">
+      <button class="donate-btn" onclick="openDonate()">☕ 请开发者喝杯咖啡</button>
+    </div>
+  `;
+
   container.innerHTML = html;
 
   if (typeof renderAd === 'function') renderAd(container);
